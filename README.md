@@ -1,6 +1,7 @@
 ![](../../workflows/gds/badge.svg) ![](../../workflows/docs/badge.svg) ![](../../workflows/test/badge.svg) ![](../../workflows/fpga/badge.svg)
 
-# Tiny Tapeout Verilog Project Template
+# MicroSchemeOC
+A TinyTapeout implementation of the 1984 Scheme On A Chip project
 
 - [Read the documentation for project](docs/info.md)
 
@@ -8,7 +9,7 @@
 
 Tiny Tapeout is an educational project that aims to make it easier and cheaper than ever to get your digital and analog designs manufactured on a real chip.
 
-To learn more and get started, visit https://tinytapeout.com.
+To learn more and get started, visit https://tinytapeout.com. This project uses the [official TTT Verilog template](https://github.com/TinyTapeout) for the project scaffolding; see the template repository for further details.
 
 ## Set up your Verilog project
 
