@@ -1,7 +1,7 @@
 ![](../../workflows/gds/badge.svg) ![](../../workflows/docs/badge.svg) ![](../../workflows/test/badge.svg) ![](../../workflows/fpga/badge.svg)
 
-# MicroSchemeOC
-A TinyTapeout implementation of the 1984 Scheme On A Chip project
+# Yesod AST on a Chip
+A TinyTapeout implementation of the Yesod portable code transport format.
 
 - [Read the documentation for project](docs/info.md)
 
